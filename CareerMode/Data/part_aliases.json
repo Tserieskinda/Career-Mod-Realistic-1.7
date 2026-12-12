@@ -1,0 +1,78 @@
+{
+  "Base@4": ["Base_0_0"],
+  "Base@5": ["Base_0_1"],
+  "Base@6": ["Base_0_2"],
+
+  "Cone Round@3": ["Cone Round_0_0"],
+  "Cone Round@4": ["Cone Round_0_1"],
+
+  "Cone Side@2": ["Cone Side_0_0"],
+  "Cone Side@3": ["Cone Side_0_1"],
+  "Cone Side@4": ["Cone Side_0_2"],
+
+  "Cone@2": ["Cone_0_0"],
+  "Cone@3": ["Cone_0_1"],
+  "Cone@4": ["Cone_0_2", "Cone_0_3"],
+
+  "Docking Port@0.95": ["Docking Port_0_0"],
+  "Docking Port@2": ["Docking Port_0_1"],
+  "Docking Port@3": ["Docking Port_0_2"],
+
+  "Fairing Cone Round@2": ["Fairing Cone Round_0_0"],
+  "Fairing Cone Round@3": ["Fairing Cone Round_0_1"],
+  "Fairing Cone Round@4": ["Fairing Cone Round_0_2"],
+  "Fairing Cone Round@5": ["Fairing Cone Round_0_3"],
+  "Fairing Cone Round@6": ["Fairing Cone Round_0_4"],
+  "Fairing Cone Round@7": ["Fairing Cone Round_0_5"],
+
+  "Fairing Cone@2": ["Fairing Cone_0_0"],
+  "Fairing Cone@3": ["Fairing Cone_0_1"],
+
+  "Fairing@2": ["@width:Fairing:2"],
+  "Fairing@3": ["@width:Fairing:3"],
+  "Fairing@4": ["@width:Fairing:4"],
+  "Fairing@5": ["@width:Fairing:5"],
+  "Fairing@6": ["@width:Fairing:6"],
+  "Fairing@7": ["@width:Fairing:7"],
+
+  "Fuel Tank@4": ["Fuel Tank_0_0", "Fuel Tank_0_1", "Fuel Tank_0_2", "Fuel Tank_0_3"],
+  "Fuel Tank@6": ["Fuel Tank_1_0", "Fuel Tank_1_1", "Fuel Tank_1_2", "Fuel Tank_1_3", "Fuel Tank_1_4"],
+  "Fuel Tank@8": ["Fuel Tank_2_0", "Fuel Tank_2_1", "Fuel Tank_2_2", "Fuel Tank_2_3", "Fuel Tank_2_4"],
+  "Fuel Tank@10": ["Fuel Tank_3_0", "Fuel Tank_3_1", "Fuel Tank_3_2", "Fuel Tank_3_3", "Fuel Tank_3_4"],
+  "Fuel Tank@12": ["Fuel Tank_4_0", "Fuel Tank_4_1", "Fuel Tank_4_2", "Fuel Tank_4_3", "Fuel Tank_4_4"],
+
+  "Heat Shield Hollow@4": ["Heat Shield Hollow_0_0"],
+  "Heat Shield Hollow@5": ["Heat Shield Hollow_0_1"],
+  "Heat Shield Hollow@6": ["Heat Shield Hollow_0_2"],
+
+  "Heat Shield@2": ["Heat Shield_0_0"],
+  "Heat Shield@3": ["Heat Shield_0_1"],
+  "Heat Shield@4": ["Heat Shield_0_2"],
+  "Heat Shield@5": ["Heat Shield_0_3"],
+  "Heat Shield@6": ["Heat Shield_0_4"],
+
+  "Separator@2": ["Separator_0_0"],
+  "Separator@3": ["Separator_0_1"],
+  "Separator@4": ["Separator_0_2"],
+  "Separator@5": ["Separator_0_3"],
+  "Separator@6": ["Separator_0_4"],
+
+  "Separator New@2": ["Separator_0_0"],
+  "Separator New@3": ["Separator_0_1"],
+  "Separator New@4": ["Separator_0_2"],
+  "Separator New@5": ["Separator_0_3"],
+  "Separator New@6": ["Separator_0_4"],
+
+  "Side Fuselage@2.5": ["Side Fuselage_0_0"],
+  "Side Fuselage@3.5": ["Side Fuselage_0_1"],
+
+  "Small Probe": ["Probe_0_0"],
+
+  "Strut": ["Strut_0_0", "Strut_0_1", "Strut_0_2", "Strut_0_3", "Strut_0_4"],
+  "Strut 2": ["Strut 2_0_0", "Strut 2_0_1", "Strut 2_0_2", "Strut 2_0_3"],
+
+  "Crew Seat": ["__ignore"],
+  "Lander Can": ["__ignore"],
+  "Fuel Pipe": ["__ignore"],
+  "Fuel Pipe Corner": ["__ignore"]
+}
