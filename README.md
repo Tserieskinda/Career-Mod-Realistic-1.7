@@ -1,6 +1,6 @@
 Credits:
 
-Coders and Tools: Gemini Hydrogen, Claude
+Coders and Tools: Gemini , Claude
 Inital Testers: Tserieskinda, V, Tu-85v
 
 Tutorial: 
